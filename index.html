@@ -2,10 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ben Wei · Product Designer</title>
     <meta name="description" content="I make complex ideas easier to use by designing how they work and building prototypes to test them." />
-    <meta name="theme-color" content="#060609" />
+    <meta name="theme-color" content="#101015" />
     <meta name="color-scheme" content="dark" />
     <meta property="og:title" content="Ben Wei · Product Designer" />
     <meta property="og:description" content="I make complex ideas easier to use by designing how they work and building prototypes to test them." />
@@ -13,18 +13,188 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://files.catbox.moe" />
-    <style>
-      html, body { margin: 0; background: #060609; color: #EDEDEB; }
-      #root { width: 100%; }
-      @view-transition { navigation: auto; }
-    </style>
-    <script type="module" crossorigin src="/assets/home-DY7ybayU.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/client-DdRh5PVO.js">
-    <link rel="modulepreload" crossorigin href="/assets/framer-shim-CF45kX4p.js">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono&display=swap" />
+    <link rel="stylesheet" href="/assets/portfolio.css" />
+    <script src="/assets/portfolio.js" defer></script>
   </head>
   <body>
-    <div id="root"></div>
-    <noscript>Ben Wei · Product Designer. This site needs JavaScript.</noscript>
+    <a class="skip-link" href="#work">Skip to selected work</a>
+    <header class="site-header wrap">
+      <a class="monogram mono" href="/" aria-label="Ben Wei, home">BW<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="/play/#playground">Playground</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="contact-link" href="#talk">Contact <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main class="wrap">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="intro-role mono">Product designer <span aria-hidden="true">/</span> Pasadena, CA</p>
+          <h1 id="page-title">Ben Wei<span aria-hidden="true">.</span></h1>
+        </div>
+        <p class="intro-copy">I make complex ideas easier to use by designing how they work and building prototypes to test them.</p>
+      </section>
+
+      <section id="work" class="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title" class="mono">Selected work</h2>
+          <span class="mono section-note">2025 — 2026</span>
+        </div>
+        <ol class="project-list">
+          <li class="project project--align is-previewed">
+            <a class="project-link" href="/file-1-1/" aria-labelledby="align-name align-summary">
+              <div class="project-row">
+                <span class="project-number mono" aria-hidden="true">01</span>
+                <div>
+                  <h3 id="align-name">Align</h3>
+                  <p id="align-summary">One clear call each morning</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="preview" aria-hidden="true">
+                <div class="preview-art">
+                  <div class="preview-copy">
+                    <span class="preview-category mono">Health &amp; recovery</span>
+                    <span class="preview-title">Align</span>
+                  </div>
+                  <div class="device">
+                    <img src="/work/align-preview.webp" width="804" height="1748" alt="" fetchpriority="high" />
+                  </div>
+                </div>
+                <div class="preview-caption">
+                  <span class="mono preview-meta">Spring 2026 <span>·</span> iOS &amp; watchOS</span>
+                  <span class="preview-action">View case study <span>↗</span></span>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="project project--kin">
+            <a class="project-link" href="/file-02/" aria-labelledby="kin-name kin-summary">
+              <div class="project-row">
+                <span class="project-number mono" aria-hidden="true">02</span>
+                <div>
+                  <h3 id="kin-name">Kin</h3>
+                  <p id="kin-summary">AI helpers that ask first</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="preview" aria-hidden="true">
+                <div class="preview-art">
+                  <div class="preview-copy">
+                    <span class="preview-category mono">Household assistants</span>
+                    <span class="preview-title">Kin</span>
+                  </div>
+                  <div class="device">
+                    <img src="/work/kin-preview.webp" width="780" height="1688" alt="" />
+                  </div>
+                </div>
+                <div class="preview-caption">
+                  <span class="mono preview-meta">Oct 2025 <span>·</span> iOS</span>
+                  <span class="preview-action">View case study <span>↗</span></span>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="project project--renova">
+            <a class="project-link" href="/file-03/" aria-labelledby="renova-name renova-summary">
+              <div class="project-row">
+                <span class="project-number mono" aria-hidden="true">03</span>
+                <div>
+                  <h3 id="renova-name">ReNova</h3>
+                  <p id="renova-summary">One photo to a budgeted plan</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="preview" aria-hidden="true">
+                <div class="preview-art">
+                  <div class="preview-copy">
+                    <span class="preview-category mono">Remodeling planner</span>
+                    <span class="preview-title">ReNova</span>
+                  </div>
+                  <div class="device device--room"></div>
+                  <div class="device">
+                    <img src="/work/renova-preview.webp" width="780" height="1688" alt="" />
+                  </div>
+                </div>
+                <div class="preview-caption">
+                  <span class="mono preview-meta">2025 <span>·</span> iOS</span>
+                  <span class="preview-action">View case study <span>↗</span></span>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="in-progress" aria-labelledby="progress-title">
+        <div class="section-heading">
+          <h2 id="progress-title" class="mono">In progress</h2>
+        </div>
+        <ul class="concept-list">
+          <li>
+            <img src="/work/rivian-cockpit.webp" loading="lazy" alt="A Rivian truck parked on a rock at dusk" />
+            <h3>Rivian</h3>
+            <p>A 2035 cockpit concept</p>
+          </li>
+          <li>
+            <img src="/work/find-a-way-out.webp" loading="lazy" alt="A figure in a room of anatomy posters, with a flashlight view inset" />
+            <h3>Find a Way Out</h3>
+            <p>A horror game in Unreal Engine 5</p>
+          </li>
+          <li>
+            <img src="/work/retro-robotaxi.webp" loading="lazy" alt="A rounded pink cabin with open glass doors and cream bench seats" />
+            <h3>Retro Robotaxi</h3>
+            <p>A screenless robotaxi with a retro cabin</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="playground" class="side-section" aria-labelledby="play-title">
+        <div class="section-heading">
+          <h2 id="play-title" class="mono">Playground</h2>
+        </div>
+        <div class="side-content">
+          <p>School Inbox, a Helvetica specimen cover, a 3D tea set, and a lab for live button designs.</p>
+          <div class="text-links">
+            <a href="/play/#playground">Explore the Playground <span aria-hidden="true">↗</span></a>
+            <a href="/Advanced-Interface/Buttons/">Open the Buttons lab <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="side-section" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title" class="mono">About</h2>
+        </div>
+        <div class="side-content about-content">
+          <img src="/play/ben-wei.webp" alt="Ben Wei, linocut portrait" loading="lazy" />
+          <div>
+            <p>I’m a product designer based in Pasadena. I started in computer science and still like building in code to see how an idea actually feels to use.</p>
+            <div class="text-links">
+              <a href="/play/#about">More about me <span aria-hidden="true">↗</span></a>
+              <a href="#resume">Résumé <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="resume" class="side-section" aria-labelledby="resume-title">
+        <div class="section-heading">
+          <h2 id="resume-title" class="mono">Résumé</h2>
+        </div>
+        <div class="side-content">
+          <p>Product design, interaction design, UX research, and prototyping in code.</p>
+          <p class="resume-tools">Figma, Framer, and React</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="talk" class="site-footer wrap">
+      <h2 class="mono">Let’s talk</h2>
+      <a href="mailto:bensonwei01@gmail.com">bensonwei01@gmail.com <span aria-hidden="true">↗</span></a>
+    </footer>
   </body>
 </html>
