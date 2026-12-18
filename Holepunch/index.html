@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holepunch Type Set</title>
+<meta name="claude:search" content="A design-set website for Holepunch Black, an original ultra-heavy display typeface where every letter is a solid slab carved by one round punch. Visitors type in a live tester, watch the punch carve each glyph, browse colour and type tokens, components and sample signage, poster and ticket. Looks like black vinyl lettering on brushed aluminium with a cobalt accent; a type specimen and brand guidelines site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion: a type foundry specimen, confident and dry
+   IDEA a sign-maker's sample plate: black vinyl on brushed aluminium, every form cut by one round punch
+   PICTURE the punch at work, carving the letters of the name, path and tool head drawn over the glyph
+   COLOUR aluminium ground, vinyl black, card white, cobalt for the punch; the hole itself is a colour
+   TYPE Holepunch Black for display, Instrument Sans for text
+   LAYOUT name across the top, carving stage beneath beside facts; phone: name, stage, facts */
+@font-face{font-family:"Holepunch";src:url(fonts/Holepunch-Black.woff2) format("woff2");font-display:block}
+:root{color-scheme:light dark;--bg:light-dark(#d8d5cf,#121212);--ink:light-dark(#0c0c0d,#ebe8e2);--card:light-dark(#f6f5f1,#1d1d1c);--line:light-dark(#0c0c0d24,#ebe8e226);--soft:light-dark(#55534f,#a9a6a0);--co:light-dark(#2a3cff,#7d89ff);--on-co:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.hp{font-family:"Holepunch",system-ui,sans-serif;font-weight:400;line-height:.92;letter-spacing:0}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.alu{background:var(--bg);background-image:repeating-linear-gradient(90deg,#ffffff0a 0 1px,transparent 1px 3px)}
+.card{background:var(--card)}
+.night{background:#0c0c0d;color:#ebe8e2;--ink:#ebe8e2;--soft:#a9a6a0;--line:#ebe8e226;--card:#1d1d1c}
+h2{font-family:"Holepunch",system-ui;font-weight:400;font-size:clamp(32px,4.4vw,52px);line-height:1;margin:0 0 12px;text-wrap:balance}
+h3{font-size:17px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 14px;max-width:62ch}
+.lede{font-size:17px;color:var(--soft)}
+a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin-bottom:clamp(28px,4vw,56px)}
+nav .mark{font:28px/1 "Holepunch";text-decoration:none;margin-right:auto}
+nav .back{flex-basis:100%;margin-bottom:10px}
+nav a{text-decoration:none;font-weight:500}
+nav a:not(.mark):hover{text-decoration:underline;text-underline-offset:4px}
+.name{font-size:clamp(46px,13.4vw,188px);margin:0 0 clamp(20px,3vw,40px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:stretch}
+.fig{position:relative;min-height:420px;background:var(--card);border-radius:22px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;left:18px;bottom:14px;font-size:14px;color:var(--soft)}
+dl.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:18px 0 22px;border-top:1px solid var(--line)}
+.facts div{padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font:30px/1.05 "Holepunch"}
+/* components */
+.btn{--h:#0000;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px 0 40px;border-radius:999px;border:0;font:600 16px/1 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;background:var(--ink);color:var(--bg);-webkit-mask:radial-gradient(circle at 20px 50%,#0000 6px,#000 6.5px);mask:radial-gradient(circle at 20px 50%,#0000 6px,#000 6.5px)}
+.btn.co{background:var(--co);color:var(--on-co)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn:hover{filter:brightness(1.18)}.btn:active{transform:translateY(1px)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+/* tester */
+.tester textarea{width:100%;min-height:1.3em;border:0;background:transparent;color:var(--ink);font-family:"Holepunch";line-height:1;resize:vertical;padding:0;overflow-wrap:anywhere}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;padding:14px 0;border-block:1px solid var(--line);margin:20px 0 28px}
+.ctl label{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--soft)}
+.ctl output{font-variant-numeric:tabular-nums;color:var(--ink);min-width:3.2em}
+input[type=range]{accent-color:var(--co);width:150px;height:44px}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed=true]{outline:3px solid var(--co);outline-offset:2px}
+.stage-t{border-radius:22px;padding:clamp(18px,3vw,40px);transition:background .2s,color .2s}
+/* glyphs */
+.gl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:6px;align-content:start}
+.grid button{aspect-ratio:1;border:0;border-radius:12px;background:var(--card);color:var(--ink);font:30px/1 "Holepunch";cursor:pointer}
+.grid button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid button:hover{box-shadow:inset 0 0 0 2px var(--co)}
+.plist{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.plist li{background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px}
+/* system */
+.sys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:24px 0 48px}
+.chip{border-radius:18px;min-height:170px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-size:14px;border:1px solid var(--line)}
+.chip b{font-size:16px}
+.chip.hole{background:radial-gradient(circle at 50% 42%,var(--bg) 0 34px,transparent 35px),var(--ink);color:var(--bg)}
+.scale{display:grid;gap:0}
+.scale>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.scale small{font-size:14px;color:var(--soft)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.rules svg{width:100%;height:auto;display:block;margin-bottom:12px;background:var(--card);border-radius:16px}
+/* components */
+.comp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.box{background:var(--card);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.box>small{color:var(--soft);font-size:14px}
+.tag{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px 0 30px;border-radius:10px 999px 999px 10px;background:var(--co);color:#fff;font:20px/1 "Holepunch";-webkit-mask:radial-gradient(circle at 14px 50%,#0000 5px,#000 5.5px);mask:radial-gradient(circle at 14px 50%,#0000 5px,#000 5.5px)}
+.tag.k{background:var(--ink);color:var(--bg)}
+.field{display:grid;gap:6px;font-size:14px;color:var(--soft)}
+.field input{height:48px;border-radius:14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:16px "Instrument Sans";padding:0 14px}
+.tabs{display:flex;gap:4px;background:var(--bg);padding:4px;border-radius:999px;width:max-content;max-width:100%;flex-wrap:wrap}
+.tabs button{min-height:40px;border:0;border-radius:999px;padding:0 16px;background:transparent;color:var(--ink);font:600 15px "Instrument Sans";cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.count{display:flex;align-items:center;gap:14px}
+.count span{font:64px/1 "Holepunch"}
+.ticket{position:relative;border-radius:18px;background:var(--ink);color:var(--bg);padding:20px 22px 20px 52px;-webkit-mask:radial-gradient(circle at 24px 24px,#0000 7px,#000 7.5px),radial-gradient(circle at 24px calc(100% - 24px),#0000 7px,#000 7.5px);-webkit-mask-composite:source-in;mask:radial-gradient(circle at 24px 24px,#0000 7px,#000 7.5px),radial-gradient(circle at 24px calc(100% - 24px),#0000 7px,#000 7.5px);mask-composite:intersect}
+.ticket .hp{font-size:26px;white-space:nowrap}
+/* in use */
+.use{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:28px}
+.sign{grid-column:span 4;border-radius:14px;padding:clamp(18px,3vw,36px);background:linear-gradient(105deg,#cfccc6,#ecebe7 40%,#c4c1bb 70%,#e3e1dc);background-blend-mode:normal;color:#0c0c0d;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 20px;align-items:center;box-shadow:inset 0 0 0 1px #0002,inset 0 2px 0 #fff8}
+.sign .num{font:clamp(70px,11vw,150px)/.85 "Holepunch"}
+.sign .where{font:clamp(30px,4.6vw,62px)/.95 "Holepunch"}
+.sign .arr{width:clamp(56px,7vw,96px);height:auto}
+.sign .sub{grid-column:2/4;font-weight:600}
+.poster{grid-column:span 2;grid-row:span 2;border-radius:14px;background:#2a3cff;color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-height:460px}
+.poster .hp{font-size:clamp(54px,7vw,92px)}
+.poster p{color:#fff;font-weight:500}
+.tk2{grid-column:span 2;border-radius:14px;background:#f6f5f1;color:#0c0c0d;padding:18px 18px 18px 54px;-webkit-mask:radial-gradient(circle at 26px 50%,#0000 9px,#000 9.5px);mask:radial-gradient(circle at 26px 50%,#0000 9px,#000 9.5px)}
+.tk2 .hp{font-size:44px}
+.stick{grid-column:span 2;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.stick div{width:118px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:38px/1 "Holepunch"}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+footer .hp{font-size:clamp(46px,8vw,110px)}
+@media(max-width:900px){.hero,.gl{grid-template-columns:minmax(0,1fr)}.sys{grid-template-columns:repeat(3,minmax(0,1fr))}.comp{grid-template-columns:repeat(2,minmax(0,1fr))}.sign,.poster,.tk2,.stick{grid-column:span 6}.poster{grid-row:auto;min-height:380px}}
+@media(max-width:600px){.fig{min-height:320px}.sys{grid-template-columns:repeat(2,minmax(0,1fr))}.comp,.rules{grid-template-columns:minmax(0,1fr)}.scale>div{grid-template-columns:minmax(0,1fr);gap:4px}.foot{grid-template-columns:minmax(0,1fr)}.sign{grid-template-columns:auto minmax(0,1fr)}.sign .arr{display:none}.sign .sub{grid-column:1/3}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band alu">
+ <div class="in">
+  <nav aria-label="Sections"><a class="back" href="/#playground">← Playground</a><a class="mark" href="#top">Holepunch</a><a href="#tester">Tester</a><a href="#glyphs">Glyphs</a><a href="#system">System</a><a href="#components">Components</a><a href="#use">In use</a></nav>
+  <h1 class="hp name" id="top">Holepunch</h1>
+  <div class="hero">
+   <div class="fig" id="hero-fig" aria-label="The punch carving each letter of the name"><svg id="hero-svg" role="img"></svg><div class="cap" id="hero-cap">Loading the punch…</div></div>
+   <div>
+    <p class="lede">A black display face cut from solid slabs with one round punch, 130 units across. Every hole, slot and mouth is that same tool. Where a slot stops inside a letter, it squares off around a round boss and leaves two sharp horns.</p>
+    <dl class="facts">
+     <div><dt>Weight</dt><dd>Black</dd></div>
+     <div><dt>Glyphs</dt><dd id="f-count">49</dd></div>
+     <div><dt>Punch diameter</dt><dd>130</dd></div>
+     <div><dt>Cap height</dt><dd>700</dd></div>
+    </dl>
+    <div class="row"><a class="btn co" href="#tester">Try the tester</a><a class="btn ghost" href="#system">See the system</a></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="band card tester" id="tester">
+ <div class="in">
+  <h2>Type something heavy</h2>
+  <p class="lede">Capitals only: lowercase keys type the same letters. Figures and basic punctuation are in.</p>
+  <div class="ctl">
+   <label for="t-size">Size <input type="range" id="t-size" min="24" max="240" value="132"><output id="o-size">132px</output></label>
+   <label for="t-track">Tracking <input type="range" id="t-track" min="-40" max="200" value="0"><output id="o-track">0</output></label>
+   <div class="row" role="group" aria-label="Colour pairs" id="pairs"></div>
+  </div>
+  <div class="stage-t" id="t-stage"><textarea id="t-text" rows="2" spellcheck="false" aria-label="Tester text">Punched from solid black</textarea></div>
+ </div>
+</section>
+
+<section class="band alu" id="glyphs">
+ <div class="in gl">
+  <div>
+   <h2>Every glyph, and how it was cut</h2>
+   <p class="lede">Pick a character to see its slab and the paths the punch travelled. A hole is one strike, a slot is the punch dragged in a line, a sweep clears a whole area.</p>
+   <div class="grid" id="grid"></div>
+  </div>
+  <div>
+   <div class="fig" style="min-height:460px"><svg id="g-svg" role="img"></svg><div class="cap" id="g-cap"></div></div>
+   <ul class="plist" id="g-list"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band card" id="system">
+ <div class="in">
+  <h2>The system</h2>
+  <p class="lede">Four colours and a hole. The fifth swatch is empty on purpose: the punched hole is part of the palette and shows whatever sits behind it.</p>
+  <div class="sys">
+   <div class="chip" style="background:#0c0c0d;color:#ebe8e2"><b>Vinyl black</b>#0C0C0D · type, fills</div>
+   <div class="chip" style="background:#d8d5cf;color:#0c0c0d"><b>Aluminium</b>#D8D5CF · ground</div>
+   <div class="chip" style="background:#f6f5f1;color:#0c0c0d"><b>Card</b>#F6F5F1 · surfaces</div>
+   <div class="chip" style="background:#2a3cff;color:#fff"><b>Cobalt</b>#2A3CFF · the punch, actions</div>
+   <div class="chip hole"><b>Hole</b>Transparent · cut, never filled</div>
+  </div>
+  <div class="scale">
+   <div><small>Display · Holepunch 120/0.9</small><span class="hp" style="font-size:clamp(54px,9vw,120px)">Slab 4</span></div>
+   <div><small>Headline · Holepunch 52/1</small><span class="hp" style="font-size:clamp(32px,4.4vw,52px)">Cut once, cut clean</span></div>
+   <div><small>Label · Holepunch 24/1</small><span class="hp" style="font-size:24px">Gate 12 · Level 3</span></div>
+   <div><small>Text · Instrument Sans 17/1.55</small><span style="font-size:17px">Holepunch is for words you can count on one hand. Set running text in Instrument Sans and let the black face carry names, numbers and signs.</span></div>
+  </div>
+  <div class="rules">
+   <div><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="40" y="25" width="220" height="100" rx="18" fill="var(--ink)"/><circle cx="150" cy="75" r="22" fill="var(--card)"/><circle cx="150" cy="75" r="22" fill="none" stroke="var(--co)" stroke-width="3" stroke-dasharray="5 5"/></svg><h3>One tool</h3><p>Counters are never drawn. They are cut by the Ø130 punch, so inner curves match across every letter.</p></div>
+   <div><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="40" y="25" width="220" height="100" rx="18" fill="var(--ink)"/><path d="M150 75H280" stroke="var(--card)" stroke-width="44" stroke-linecap="round"/><path d="M150 75H280" stroke="var(--co)" stroke-width="3" stroke-dasharray="6 6"/><circle cx="150" cy="75" r="22" fill="none" stroke="var(--co)" stroke-width="3"/></svg><h3>Slots run off the edge</h3><p>A mouth is the punch dragged out of the slab. Where it leaves, the corners soften into round lips.</p></div>
+   <div><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="40" y="25" width="220" height="100" rx="18" fill="var(--ink)"/><path d="M110 47H178A28 28 0 0 1 178 103H110Z" fill="var(--card)"/><circle cx="110" cy="75" r="21" fill="var(--ink)"/><circle cx="110" cy="75" r="21" fill="none" stroke="var(--co)" stroke-width="3" stroke-dasharray="5 4"/></svg><h3>Dead ends keep a boss</h3><p>Where a slot stops against a stem, its end is squared off and a round boss stays standing, so the counter wraps it in two sharp horns. Used on B D E F H K M P R S 3 5.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alu" id="components">
+ <div class="in">
+  <h2>Components</h2>
+  <p class="lede">Interface parts carry the same punch: a single hole that marks where to grip, hang or tear.</p>
+  <div class="comp">
+   <div class="box"><small>Buttons</small><div class="row"><button class="btn co" type="button">Book a slot</button><button class="btn" type="button">Save</button><button class="btn ghost" type="button">Cancel</button></div></div>
+   <div class="box"><small>Tags</small><div class="row"><span class="tag">New</span><span class="tag k">Gate 4</span><span class="tag">Sold out</span></div></div>
+   <div class="box"><small>Tabs</small><div class="tabs" role="tablist" id="tabs"><button role="tab" aria-selected="true" type="button">Day</button><button role="tab" aria-selected="false" type="button">Week</button><button role="tab" aria-selected="false" type="button">Month</button></div></div>
+   <div class="box"><small>Input</small><label class="field" for="c-name">Name on the ticket<input id="c-name" value="Ines Moraga" autocomplete="off"></label></div>
+   <div class="box"><small>Counter</small><div class="count"><button class="btn" type="button" id="c-minus" aria-label="Fewer" style="font-size:22px">−</button><span id="c-val" aria-live="polite">02</span><button class="btn co" type="button" id="c-plus" aria-label="More" style="font-size:22px">+</button></div></div>
+   <div class="box"><small>Pass</small><div class="ticket"><div class="hp">Row 7 · Seat 14</div><div style="opacity:.75;font-size:14px">Holds at the door until 19:30</div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band night" id="use">
+ <div class="in">
+  <h2>In use</h2>
+  <p class="lede">Where the face belongs: plates, posters, passes and stickers. All sample content.</p>
+  <div class="use">
+   <div class="sign" aria-label="Sample wayfinding sign"><span class="num">4</span><span class="where">Platform</span><svg class="arr" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 50H74M50 24l26 26-26 26" fill="none" stroke="#0c0c0d" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sub">Coast line · lifts and step-free route on the left</span></div>
+   <div class="poster"><div class="hp">Print<br>Fair<br>2027</div><div><p>Risograph, letterpress and zines. Three halls, one weekend.</p><div class="row"><span class="tag k" style="background:#fff;color:#2a3cff">Mar 13–14</span></div></div></div>
+   <div class="tk2"><div style="font-size:14px;opacity:.7">Admit one</div><div class="hp">Hall B</div><div style="font-weight:600">Sat 13 Mar · 10:00</div></div>
+   <div class="stick"><div style="background:#ebe8e2;color:#0c0c0d">HP</div><div style="background:#2a3cff;color:#fff">OK</div></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band alu">
+ <div class="in foot"><div><div class="hp">Holepunch</div><p class="note">Holepunch Black 1.0 · 49 glyphs · caps, figures, punctuation. An original face; its black weight and soft terminals were prompted by a photo of sign lettering, and every form here was drawn new from the one-punch rule.</p></div>
+ <a class="btn co" href="#top">Back to top</a></div>
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const PAIRS = [['#0c0c0d', '#d8d5cf', 'Black on aluminium'], ['#ebe8e2', '#0c0c0d', 'Aluminium on black'], ['#fff', '#2a3cff', 'White on cobalt'], ['#0c0c0d', '#f6f5f1', 'Black on card']];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let D = null;
+
+// ---------- tester
+const tSize = $('#t-size'), tTrack = $('#t-track'), tText = $('#t-text'), tStage = $('#t-stage');
+const fit = () => { tText.style.height = 'auto'; tText.style.height = tText.scrollHeight + 'px'; };
+const applyT = () => {
+  tText.style.fontSize = tSize.value + 'px';
+  tText.style.letterSpacing = (tTrack.value / 1000) + 'em';
+  $('#o-size').textContent = tSize.value + 'px';
+  $('#o-track').textContent = tTrack.value;
+  fit();
+};
+$('#pairs').innerHTML = PAIRS.map((p, i) => `<button class="sw" type="button" aria-pressed="${i === 0}" aria-label="${p[2]}" data-i="${i}" style="background:linear-gradient(135deg,${p[1]} 50%,${p[0]} 50%)"></button>`).join('');
+const setPair = i => {
+  const [fg, bg] = PAIRS[i];
+  tStage.style.background = bg; tStage.style.color = fg; tText.style.color = fg;
+  document.querySelectorAll('#pairs .sw').forEach(b => b.setAttribute('aria-pressed', b.dataset.i == i));
+};
+$('#pairs').addEventListener('click', e => { const b = e.target.closest('.sw'); if (b) setPair(+b.dataset.i); });
+[tSize, tTrack].forEach(el => el.addEventListener('input', applyT));
+tText.addEventListener('input', fit);
+addEventListener('resize', fit);
+setPair(0); applyT();
+
+// ---------- components
+$('#tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('#tabs').querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', x === b));
+});
+let n = 2;
+const showN = () => $('#c-val').textContent = String(n).padStart(2, '0');
+$('#c-minus').addEventListener('click', () => { n = Math.max(0, n - 1); showN(); });
+$('#c-plus').addEventListener('click', () => { n = Math.min(99, n + 1); showN(); });
+
+// ---------- glyph drawing
+// keep the head on the slab: trim the far-off part of each path for the head and centre lines
+const onSlab = (p, adv) => p.pts.map(([x, y]) => [Math.max(-40, Math.min(adv + 40, x)), Math.max(-60, Math.min(D.cap + 60, y))]);
+const kind = p => p.fill ? 'sweep' : (p.pts.every(q => Math.hypot(q[0] - p.pts[0][0], q[1] - p.pts[0][1]) < 120) ? 'hole' : 'slot');
+const ptsAttr = pts => pts.map(q => q.join(',')).join(' ');
+function shape(p, i) {
+  const a = `data-i="${i}" class="pc" fill="${p.fill ? 'url(#hatch)' : 'none'}" stroke="url(#hatch)" stroke-width="130" stroke-linecap="round" stroke-linejoin="round"`;
+  if (p.pts.length === 1) return `<circle cx="${p.pts[0][0]}" cy="${p.pts[0][1]}" r="65" fill="url(#hatch)" data-i="${i}" class="pc"/>`;
+  return p.fill ? `<polygon points="${ptsAttr(p.pts)}" ${a}/>` : `<polyline points="${ptsAttr(p.pts)}" ${a}/>`;
+}
+function draw(svg, ch) {
+  const g = D.glyphs[ch];
+  const lo = ch === 'Q' || ch === ',' || ch === ';' || ch === '/' ? -200 : -150;
+  svg.setAttribute('viewBox', `-90 ${-(D.cap + 120)} ${g.adv + 180} ${D.cap + 120 - lo}`);
+  svg.setAttribute('aria-label', `Glyph ${ch} with ${g.punches.length} punch paths`);
+  svg.innerHTML = `<defs><pattern id="hatch" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="22" height="22" fill="var(--co)" fill-opacity=".1"/><rect width="5" height="22" fill="var(--co)" fill-opacity=".45"/></pattern><clipPath id="clip-${svg.id}"><rect class="cr"/></clipPath></defs>
+  <g transform="scale(1,-1)">
+   <line x1="-90" x2="${g.adv + 90}" y1="0" y2="0" stroke="var(--line)" stroke-width="3"/>
+   <line x1="-90" x2="${g.adv + 90}" y1="${D.cap}" y2="${D.cap}" stroke="var(--line)" stroke-width="3"/>
+   <g clip-path="url(#clip-${svg.id})">${g.punches.map(shape).join('')}</g>
+   <path class="gp" d="${g.d}" fill="var(--ink)"/>
+   <g class="cl">${g.punches.map((p, i) => p.pts.length > 1 ? `<polyline data-i="${i}" points="${ptsAttr(onSlab({pts: p.fill ? [...p.pts, p.pts[0]] : p.pts}, g.adv))}" fill="none" stroke="var(--co)" stroke-width="5" stroke-dasharray="18 14"/>` : '').join('')}</g>
+   <g>${(g.bosses || []).map(b => `<circle cx="${b[0]}" cy="${b[1]}" r="${b[2]}" fill="none" stroke="var(--co)" stroke-width="5" stroke-dasharray="12 9"/>`).join('')}</g>
+   <circle class="head" r="65" fill="none" stroke="var(--co)" stroke-width="7" cx="-999" cy="-999"/>
+  </g>`;
+  const bb = svg.querySelector('.gp').getBBox(), r = svg.querySelector('.cr');
+  const x0 = Math.min(bb.x, 0), x1 = Math.max(bb.x + bb.width, g.adv - 90);
+  r.setAttribute('x', x0); r.setAttribute('y', Math.min(bb.y, 0)); r.setAttribute('width', x1 - x0); r.setAttribute('height', Math.max(bb.y + bb.height, D.cap) - Math.min(bb.y, 0));
+  return g;
+}
+function along(pts, t) {
+  if (pts.length === 1) return pts[0];
+  const seg = [], tot = pts.slice(1).reduce((s, q, i) => { const l = Math.hypot(q[0] - pts[i][0], q[1] - pts[i][1]); seg.push(l); return s + l; }, 0);
+  let d = t * tot;
+  for (let i = 0; i < seg.length; i++) {
+    if (d <= seg[i] || i === seg.length - 1) { const f = seg[i] ? Math.min(1, d / seg[i]) : 0; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; }
+    d -= seg[i];
+  }
+}
+
+// ---------- hero animation
+const WORD = 'HOLEPUNCH', hero = $('#hero-svg'), hcap = $('#hero-cap');
+let li = 0, t0 = 0, cur = null;
+const STEP = 900, HOLD = 1300;
+function startLetter() {
+  const ch = WORD[li % WORD.length];
+  cur = { ch, g: draw(hero, ch) };
+  hero.querySelectorAll('.pc,.cl polyline').forEach(e => e.style.opacity = reduce ? 1 : 0);
+  hcap.textContent = `${ch} · ${cur.g.punches.length} cut${cur.g.punches.length > 1 ? 's' : ''}: ${cur.g.punches.map(kind).join(', ')}${cur.g.bosses.length ? ` · ${cur.g.bosses.length} boss${cur.g.bosses.length > 1 ? 'es' : ''}` : ''}`;
+  t0 = performance.now();
+}
+function tick(now) {
+  const g = cur.g, k = g.punches.length, el = Math.max(0, now - t0), i = Math.floor(el / STEP);
+  const head = hero.querySelector('.head');
+  if (i < k) {
+    const p = g.punches[i], [x, y] = along(onSlab(p, g.adv), (el % STEP) / STEP);
+    head.setAttribute('cx', x); head.setAttribute('cy', y);
+    hero.querySelectorAll(`[data-i="${i}"]`).forEach(e => e.style.opacity = Math.min(1, (el % STEP) / STEP * 1.6));
+  } else head.setAttribute('cx', -999);
+  if (el > k * STEP + HOLD) { li++; startLetter(); }
+  requestAnimationFrame(tick);
+}
+
+// ---------- glyph browser
+const gsvg = $('#g-svg');
+function pick(ch) {
+  const g = draw(gsvg, ch);
+  const h = gsvg.querySelector('.head'), p0 = g.punches[0];
+  if (p0) { const [x, y] = onSlab(p0, g.adv)[0]; h.setAttribute('cx', x); h.setAttribute('cy', y); }
+  $('#g-cap').textContent = `${ch} · advance ${g.adv}`;
+  const counts = {};
+  g.punches.forEach(p => counts[kind(p)] = (counts[kind(p)] || 0) + 1);
+  if (g.bosses && g.bosses.length) counts.boss = g.bosses.length;
+  $('#g-list').innerHTML = g.punches.length ? Object.entries(counts).map(([k, v]) => `<li>${v} ${k}${v > 1 ? (k === 'boss' ? 'es' : 's') : ''}</li>`).join('') : '<li>No cuts: a solid slab</li>';
+  document.querySelectorAll('#grid button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === ch));
+}
+$('#grid').addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(b.dataset.c); });
+
+fetch('glyphs.json').then(r => r.json()).then(data => {
+  D = data;
+  const ORDER = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,:;\u00b7-\u2013!?\'"/+';
+  const chars = [...ORDER].filter(c => D.glyphs[c]).concat(Object.keys(D.glyphs).filter(c => !ORDER.includes(c)));
+  $('#f-count').textContent = chars.length;
+  $('#grid').innerHTML = chars.map(c => `<button type="button" data-c="${c.replace(/"/g, '&quot;')}" aria-pressed="false" aria-label="Glyph ${c.replace(/"/g, '&quot;')}">${c.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</button>`).join('');
+  document.fonts.ready.then(() => {
+    pick('A');
+    startLetter();
+    if (!reduce) requestAnimationFrame(tick);
+  });
+}).catch(() => { hcap.textContent = 'Could not load glyph data.'; });
+}
+</script>
+</body>
+</html>
